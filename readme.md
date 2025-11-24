@@ -1,0 +1,1 @@
+# static website deployment using storage account
